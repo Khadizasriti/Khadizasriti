@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 30px;
+}
+
+/* Header */
+header {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Sections */
+section {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+section h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 5px;
+}
+
+/* Experience & Projects */
+.experience-item,
+.project-item {
+  margin-bottom: 18px;
+}
+
+.experience-item h3,
+.project-item h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.experience-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+ul {
+  margin-top: 8px;
+  margin-left: 20px;
+}
+
+ul li {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+  margin-top: 30px;
+}
